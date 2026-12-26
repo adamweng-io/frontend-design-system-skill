@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M3 Design System Workbench — Unified Tokens & Visual QA</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231a56db'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='700' fill='white'%3EM3%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../tokens.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Adaptive Side Navigation (Drawer on Desktop, Rail on Tablet, Hidden on Mobile) -->
+    <aside class="nav-side" aria-label="Primary Navigation">
+      <div class="nav-inner">
+        <div class="nav-brand">
+          <span class="brand-mark" aria-hidden="true">M3</span>
+          <div class="brand-text">
+            <span class="brand-name">DesignOps</span>
+            <span class="brand-sub">Material 3 · v2.0</span>
+          </div>
+        </div>
+
+        <nav class="nav-list">
+          <a href="#overview" class="nav-item is-active" aria-current="page">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            <span class="nav-label">Overview</span>
+          </a>
+          <a href="#systems" class="nav-item">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            <span class="nav-label">4 Systems</span>
+          </a>
+          <a href="#tokens" class="nav-item">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M3 12h18"/></svg>
+            <span class="nav-label">Tokens</span>
+          </a>
+          <a href="#workflow" class="nav-item">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span class="nav-label">Visual QA</span>
+          </a>
+        </nav>
+
+        <div class="nav-footer">
+          <div class="status-card">
+            <span class="status-dot" aria-hidden="true"></span>
+            <div class="status-copy">
+              <span class="status-title">Tokens Synced</span>
+              <span class="status-meta">DESIGN.md · WCAG AA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <span class="mobile-brand-mark" aria-hidden="true">M3</span>
+          <div class="search-field">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="tokenSearch" placeholder="Filter design tokens or guidelines..." aria-label="Filter design tokens" />
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button type="button" class="btn btn-tonal" id="themeToggle" aria-label="Toggle color theme">
+            <span id="themeLabel">Dark Mode</span>
+          </button>
+          <a href="#workflow" class="btn btn-filled">Run Visual QA</a>
+        </div>
+      </header>
+
+      <main class="main-content" id="overview">
+        <!-- Hero Section -->
+        <section class="page-header">
+          <div class="header-copy">
+            <span class="eyebrow">ACTIVE DESIGN SYSTEM · MATERIAL DESIGN 3</span>
+            <h1>Unified Design Tokens &amp; Adaptive Verification</h1>
+            <p class="lead">
+              Built from an evaluation of Apple HIG, Google Material Design 3, Microsoft Fluent 2, and IBM Carbon.
+              Every surface, spacing unit, type role, and breakpoint is governed by <code>DESIGN.md</code> and verified across desktop, tablet, and mobile viewports.
+            </p>
+          </div>
+          <div class="header-badges">
+            <span class="chip chip-success">WCAG 2.2 AA</span>
+            <span class="chip chip-primary">4px / 8px Grid</span>
+            <span class="chip">5 M3 Breakpoints</span>
+          </div>
+        </section>
+
+        <!-- KPI Metrics Grid -->
+        <section class="kpi-grid" aria-label="System Metrics">
+          <article class="card kpi-card">
+            <span class="kpi-label">Color Roles</span>
+            <strong class="kpi-value">26</strong>
+            <span class="kpi-meta">Light &amp; Dark semantic tokens</span>
+          </article>
+          <article class="card kpi-card">
+            <span class="kpi-label">Type Scale</span>
+            <strong class="kpi-value">13</strong>
+            <span class="kpi-meta">Display → Label roles</span>
+          </article>
+          <article class="card kpi-card">
+            <span class="kpi-label">Shape Steps</span>
+            <strong class="kpi-value">7</strong>
+            <span class="kpi-meta">0px → Full pill radii</span>
+          </article>
+          <article class="card kpi-card">
+            <span class="kpi-label">Verified Viewports</span>
+            <strong class="kpi-value">3</strong>
+            <span class="kpi-meta">1440 · 768 · 390 px</span>
+          </article>
+        </section>
+
+        <!-- 4 Official Design Systems Comparison -->
+        <section class="section" id="systems">
+          <div class="section-head">
+            <div>
+              <h2>4 Official Design Systems Matrix</h2>
+              <p class="section-sub">Selection framework embedded into <code>SKILL.md</code> for automatic project alignment.</p>
+            </div>
+            <div class="filter-group" role="tablist" aria-label="Filter design systems">
+              <button type="button" class="chip-btn is-active" data-filter="all" role="tab" aria-selected="true">All Systems</button>
+              <button type="button" class="chip-btn" data-filter="selected" role="tab" aria-selected="false">Selected</button>
+            </div>
+          </div>
+
+          <div class="systems-grid" id="systemsGrid">
+            <article class="card system-card" data-status="reference">
+              <div class="system-top">
+                <span class="system-num">01</span>
+                <span class="badge">Apple Ecosystem</span>
+              </div>
+              <h3>Apple HIG</h3>
+              <p>Clarity, deference, generous whitespace, Dynamic Type, Display P3 color, and 44×44pt hit targets.</p>
+              <dl class="spec-list">
+                <div><dt>Best for</dt><dd>Consumer &amp; creative apps</dd></div>
+                <div><dt>Grid</dt><dd>Size classes &amp; safe areas</dd></div>
+              </dl>
+            </article>
+
+            <article class="card system-card is-selected" data-status="selected">
+              <div class="system-top">
+                <span class="system-num">02</span>
+                <span class="badge badge-primary">Selected · Active</span>
+              </div>
+              <h3>Google Material Design 3</h3>
+              <p>5 adaptive breakpoints, semantic tonal color roles, 15-style type scale, and 7-step shape system.</p>
+              <dl class="spec-list">
+                <div><dt>Best for</dt><dd>Cross-device web &amp; mobile</dd></div>
+                <div><dt>Grid</dt><dd>4 / 8 / 12 adaptive columns</dd></div>
+              </dl>
+            </article>
+
+            <article class="card system-card" data-status="reference">
+              <div class="system-top">
+                <span class="system-num">03</span>
+                <span class="badge">Productivity</span>
+              </div>
+              <h3>Microsoft Fluent 2</h3>
+              <p>4px base spacing ramp (+2/6/10px icon offsets), 3-tier token layers, and paired key+ambient shadows.</p>
+              <dl class="spec-list">
+                <div><dt>Best for</dt><dd>B2B React workspaces</dd></div>
+                <div><dt>Grid</dt><dd>12-col, 6 breakpoints</dd></div>
+              </dl>
+            </article>
+
+            <article class="card system-card" data-status="reference">
+              <div class="system-top">
+                <span class="system-num">04</span>
+                <span class="badge">Enterprise</span>
+              </div>
+              <h3>IBM Carbon</h3>
+              <p>2x Grid with 8px mini-unit, numbered spacing scale, Productive/Expressive type, high data density.</p>
+              <dl class="spec-list">
+                <div><dt>Best for</dt><dd>Data-heavy consoles</dd></div>
+                <div><dt>Grid</dt><dd>4 / 8 / 16 2x Grid</dd></div>
+              </dl>
+            </article>
+          </div>
+        </section>
+
+        <!-- Live Design Tokens Preview -->
+        <section class="section two-pane" id="tokens">
+          <div class="card panel">
+            <div class="panel-head">
+              <h2>Color Role Swatches</h2>
+              <span class="panel-meta">Semantic · Theme-Aware</span>
+            </div>
+            <div class="swatch-grid" id="swatchList">
+              <div class="swatch" data-token="primary">
+                <div class="swatch-chip" style="background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary);">Aa</div>
+                <div class="swatch-info">
+                  <strong>Primary</strong>
+                  <code>--md-sys-color-primary</code>
+                </div>
+              </div>
+              <div class="swatch" data-token="primary-container">
+                <div class="swatch-chip" style="background: var(--md-sys-color-primary-container); color: var(--md-sys-color-on-primary-container);">Aa</div>
+                <div class="swatch-info">
+                  <strong>Primary Container</strong>
+                  <code>--md-sys-color-primary-container</code>
+                </div>
+              </div>
+              <div class="swatch" data-token="secondary">
+                <div class="swatch-chip" style="background: var(--md-sys-color-secondary); color: var(--md-sys-color-on-secondary);">Aa</div>
+                <div class="swatch-info">
+                  <strong>Secondary</strong>
+                  <code>--md-sys-color-secondary</code>
+                </div>
+              </div>
+              <div class="swatch" data-token="tertiary">
+                <div class="swatch-chip" style="background: var(--md-sys-color-tertiary); color: var(--md-sys-color-on-tertiary);">Aa</div>
+                <div class="swatch-info">
+                  <strong>Tertiary</strong>
+                  <code>--md-sys-color-tertiary</code>
+                </div>
+              </div>
+              <div class="swatch" data-token="success">
+                <div class="swatch-chip" style="background: var(--md-sys-color-success); color: var(--md-sys-color-on-success);">Aa</div>
+                <div class="swatch-info">
+                  <strong>Success</strong>
+                  <code>--md-sys-color-success</code>
+                </div>
+              </div>
+              <div class="swatch" data-token="error">
+                <div class="swatch-chip" style="background: var(--md-sys-color-error); color: var(--md-sys-color-on-error);">Aa</div>
+                <div class="swatch-info">
+                  <strong>Error</strong>
+                  <code>--md-sys-color-error</code>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card panel">
+            <div class="panel-head">
+              <h2>Spacing &amp; Shape Ramp</h2>
+              <span class="panel-meta">4px Base Unit</span>
+            </div>
+            <div class="spacing-list">
+              <div class="spacing-row"><code>--space-2 (8px)</code><div class="spacing-bar" style="width: 16px;"></div></div>
+              <div class="spacing-row"><code>--space-4 (16px)</code><div class="spacing-bar" style="width: 32px;"></div></div>
+              <div class="spacing-row"><code>--space-6 (24px)</code><div class="spacing-bar" style="width: 48px;"></div></div>
+              <div class="spacing-row"><code>--space-8 (32px)</code><div class="spacing-bar" style="width: 64px;"></div></div>
+              <div class="spacing-row"><code>--space-12 (48px)</code><div class="spacing-bar" style="width: 96px;"></div></div>
+            </div>
+            <div class="radii-row">
+              <div class="radius-pill" style="border-radius: var(--radius-xs);">xs · 4px</div>
+              <div class="radius-pill" style="border-radius: var(--radius-sm);">sm · 8px</div>
+              <div class="radius-pill" style="border-radius: var(--radius-md);">md · 12px</div>
+              <div class="radius-pill" style="border-radius: var(--radius-lg);">lg · 16px</div>
+              <div class="radius-pill" style="border-radius: var(--radius-full);">full</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Workflow & Verification Table -->
+        <section class="section" id="workflow">
+          <div class="card panel">
+            <div class="panel-head">
+              <h2>End-to-End Visual Verification Pipeline</h2>
+              <span class="chip chip-success">Automated CDP Audit</span>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Stage</th>
+                    <th>Artifact / Tool</th>
+                    <th>Verification Gate</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Stage"><strong>1. System Selection</strong></td>
+                    <td data-label="Artifact"><code>DESIGN.md</code></td>
+                    <td data-label="Gate">4 official systems evaluated against stack &amp; users</td>
+                    <td data-label="Status"><span class="status-pill is-pass">Active</span></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Stage"><strong>2. Token Unification</strong></td>
+                    <td data-label="Artifact"><code>tokens.css</code></td>
+                    <td data-label="Gate">Zero hardcoded colors, radii, or spacing units</td>
+                    <td data-label="Status"><span class="status-pill is-pass">Active</span></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Stage"><strong>3. Skill Automation</strong></td>
+                    <td data-label="Artifact"><code>SKILL.md</code></td>
+                    <td data-label="Gate">Mandatory pre-dev read + post-dev visual QA loop</td>
+                    <td data-label="Status"><span class="status-pill is-pass">Configured</span></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Stage"><strong>4. Multi-Viewport Render</strong></td>
+                    <td data-label="Artifact"><code>scripts/visual-audit.mjs</code></td>
+                    <td data-label="Gate">Desktop (1440), Tablet (768), Mobile (390) screenshots</td>
+                    <td data-label="Status"><span class="status-pill is-pass">Verified</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation Bar (< 600px) -->
+    <nav class="nav-bottom" aria-label="Mobile Navigation">
+      <a href="#overview" class="bottom-item is-active" aria-current="page">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Overview</span>
+      </a>
+      <a href="#systems" class="bottom-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        <span>Systems</span>
+      </a>
+      <a href="#tokens" class="bottom-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M3 12h18"/></svg>
+        <span>Tokens</span>
+      </a>
+      <a href="#workflow" class="bottom-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        <span>QA</span>
+      </a>
+    </nav>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

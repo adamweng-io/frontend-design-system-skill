@@ -1,0 +1,174 @@
+/* ==========================================================================
+   DESIGN TOKENS — Google Material Design 3 (M3) + 4px Precision Spacing
+   Canonical Source: DESIGN.md
+   ========================================================================== */
+
+:root {
+  /* Color Roles — Light Theme */
+  --md-sys-color-primary: #1a56db;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #dce7ff;
+  --md-sys-color-on-primary-container: #0b2c6f;
+
+  --md-sys-color-secondary: #4e5d78;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #e3e9f5;
+  --md-sys-color-on-secondary-container: #1d2a40;
+
+  --md-sys-color-tertiary: #0e7490;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #d5f3fb;
+  --md-sys-color-on-tertiary-container: #083b4a;
+
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+
+  --md-sys-color-success: #146c2e;
+  --md-sys-color-on-success: #ffffff;
+  --md-sys-color-success-container: #d7f5df;
+  --md-sys-color-on-success-container: #072d12;
+
+  --md-sys-color-warning: #9a5b00;
+  --md-sys-color-on-warning: #ffffff;
+  --md-sys-color-warning-container: #fff0d6;
+  --md-sys-color-on-warning-container: #381e00;
+
+  --md-sys-color-surface: #f8f9fc;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f2f4f9;
+  --md-sys-color-surface-container: #eceff6;
+  --md-sys-color-surface-container-high: #e4e8f1;
+
+  --md-sys-color-on-surface: #181c24;
+  --md-sys-color-on-surface-variant: #4a5365;
+  --md-sys-color-outline: #747e91;
+  --md-sys-color-outline-variant: #d5dbe6;
+
+  /* State Layer Opacities */
+  --state-hover-opacity: 0.08;
+  --state-focus-opacity: 0.12;
+  --state-pressed-opacity: 0.12;
+
+  /* Typography Families */
+  --font-sans: 'Inter', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Typography Scale */
+  --type-display-sm-size: 2.25rem;
+  --type-display-sm-line: 2.75rem;
+  --type-headline-lg-size: 2rem;
+  --type-headline-lg-line: 2.5rem;
+  --type-headline-md-size: 1.75rem;
+  --type-headline-md-line: 2.25rem;
+  --type-headline-sm-size: 1.5rem;
+  --type-headline-sm-line: 2rem;
+  --type-title-lg-size: 1.375rem;
+  --type-title-lg-line: 1.75rem;
+  --type-title-md-size: 1rem;
+  --type-title-md-line: 1.5rem;
+  --type-title-sm-size: 0.875rem;
+  --type-title-sm-line: 1.25rem;
+  --type-body-lg-size: 1rem;
+  --type-body-lg-line: 1.5rem;
+  --type-body-md-size: 0.875rem;
+  --type-body-md-line: 1.25rem;
+  --type-body-sm-size: 0.75rem;
+  --type-body-sm-line: 1rem;
+  --type-label-lg-size: 0.875rem;
+  --type-label-lg-line: 1.25rem;
+  --type-label-md-size: 0.75rem;
+  --type-label-md-line: 1rem;
+  --type-label-sm-size: 0.6875rem;
+  --type-label-sm-line: 1rem;
+
+  /* Spacing Scale (4px Base Unit) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Shape / Border Radii (M3 7-Step Scale) */
+  --radius-none: 0px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Elevation & Shadows */
+  --elevation-0: none;
+  --elevation-1: 0 1px 2px rgba(16, 24, 40, 0.08), 0 1px 3px 1px rgba(16, 24, 40, 0.04);
+  --elevation-2: 0 2px 6px 2px rgba(16, 24, 40, 0.08), 0 1px 2px rgba(16, 24, 40, 0.06);
+  --elevation-3: 0 4px 12px 3px rgba(16, 24, 40, 0.10), 0 2px 4px rgba(16, 24, 40, 0.06);
+  --elevation-4: 0 8px 20px 4px rgba(16, 24, 40, 0.12), 0 3px 6px rgba(16, 24, 40, 0.08);
+
+  /* Layout & Component Dimensions */
+  --topbar-height: 64px;
+  --drawer-width: 260px;
+  --rail-width: 80px;
+  --bottombar-height: 64px;
+  --touch-target-min: 44px;
+  --content-max-width: 1280px;
+
+  /* Motion */
+  --motion-duration-fast: 150ms;
+  --motion-duration-standard: 200ms;
+  --motion-duration-emphasized: 300ms;
+  --motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-theme="dark"] {
+  --md-sys-color-primary: #a8c7fa;
+  --md-sys-color-on-primary: #062e6f;
+  --md-sys-color-primary-container: #0842a0;
+  --md-sys-color-on-primary-container: #d3e3fd;
+
+  --md-sys-color-secondary: #bdc7dc;
+  --md-sys-color-on-secondary: #243146;
+  --md-sys-color-secondary-container: #39465d;
+  --md-sys-color-on-secondary-container: #dfe6f5;
+
+  --md-sys-color-tertiary: #7dd3fc;
+  --md-sys-color-on-tertiary: #043242;
+  --md-sys-color-tertiary-container: #0a4f66;
+  --md-sys-color-on-tertiary-container: #d5f3fb;
+
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #93000a;
+  --md-sys-color-on-error-container: #ffdad6;
+
+  --md-sys-color-success: #6dd58c;
+  --md-sys-color-on-success: #003915;
+  --md-sys-color-success-container: #0f5223;
+  --md-sys-color-on-success-container: #d7f5df;
+
+  --md-sys-color-warning: #ffb951;
+  --md-sys-color-on-warning: #452800;
+  --md-sys-color-warning-container: #5c3800;
+  --md-sys-color-on-warning-container: #fff0d6;
+
+  --md-sys-color-surface: #111318;
+  --md-sys-color-surface-container-lowest: #161920;
+  --md-sys-color-surface-container-low: #191c22;
+  --md-sys-color-surface-container: #1e222a;
+  --md-sys-color-surface-container-high: #282c36;
+
+  --md-sys-color-on-surface: #e3e7f0;
+  --md-sys-color-on-surface-variant: #b8c0d0;
+  --md-sys-color-outline: #8c95a8;
+  --md-sys-color-outline-variant: #323846;
+
+  --elevation-1: 0 1px 3px rgba(0, 0, 0, 0.35), 0 1px 2px rgba(0, 0, 0, 0.25);
+  --elevation-2: 0 3px 8px rgba(0, 0, 0, 0.42), 0 1px 3px rgba(0, 0, 0, 0.3);
+  --elevation-3: 0 6px 16px rgba(0, 0, 0, 0.48), 0 2px 6px rgba(0, 0, 0, 0.32);
+  --elevation-4: 0 10px 26px rgba(0, 0, 0, 0.56), 0 4px 10px rgba(0, 0, 0, 0.36);
+}
